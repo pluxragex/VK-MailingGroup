@@ -1,0 +1,67 @@
+# -----------------------------
+# OS / Editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------
+# Environment / secrets
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# Node.js artifacts
+# -----------------------------
+node_modules/
+**/node_modules/
+
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+.tmp/
+temp/
+
+# package manager caches
+.npm/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+
+# -----------------------------
+# Project-specific runtime files
+# -----------------------------
+# Generated local config with token (keep template in resources)
+config.yml
+nodejs-port/config.yml
+!nodejs-port/resources/config.yml
+
+# Optional user attachments generated/used locally
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# -----------------------------
+# Keep lockfile in git
+# -----------------------------
+# (do NOT ignore package-lock.json)

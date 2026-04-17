@@ -1,0 +1,21 @@
+{
+  "name": "vk-mailing-group-node",
+  "version": "1.4.1",
+  "author": "pluxragex",
+  "description": "Node.js of VK-MailingGroup",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/main.js",
+    "check": "node --check src/main.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.8.2",
+    "compare-versions": "^6.1.1",
+    "form-data": "^4.0.1",
+    "js-yaml": "^4.1.0"
+  }
+}
